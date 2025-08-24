@@ -9,6 +9,7 @@ import HeaderLayout from './components/Layouts/HeaderLayout.tsx';
 import FooterLayout from './components/Layouts/FooterLayout.tsx';
 import { AuthProvider } from './contexts/AuthContext.tsx';
 import MyCollectionPage from './pages/my-collection.tsx';
+import ProfilePage from './pages/profile.tsx';
 
 const router = createBrowserRouter([
   {
@@ -35,6 +36,16 @@ const router = createBrowserRouter([
       <>
         <HeaderLayout />
         <MyCollectionPage />
+        <FooterLayout />
+      </>
+    )
+  },
+  {
+    path: "/profile",
+    element: (
+      <>
+        <HeaderLayout />
+        <ProfilePage />
         <FooterLayout />
       </>
     )

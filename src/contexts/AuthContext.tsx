@@ -1,5 +1,5 @@
 import { createContext, useContext, useState, useEffect } from "react";
-import { getCurrentUser } from "../services/auth";
+import { getCurrentUser } from "../services/user";
 
 interface AuthContextType {
   isLoggedIn: boolean;

@@ -3,3 +3,4 @@ export interface Constants {
 }
 
 export const apiUrl: Constants["apiUrl"] = import.meta.env.VITE_FIRESTORE_URL || null;
+export const storage = sessionStorage;

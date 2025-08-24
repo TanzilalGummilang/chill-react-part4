@@ -1,5 +1,5 @@
 import { apiUrl } from "../utils/constants";
-import type { FirestoreResponse } from "./types";
+import type { FirestoreDocuments } from "./types";
 
 export interface Film {
   image: string;
@@ -21,7 +21,7 @@ export async function retrieveFilms(): Promise<StoredFilm[]> {
       return [];
     }
 
-    const data = await response.json() as FirestoreResponse;
+    const data = await response.json() as FirestoreDocuments;
     if (!data || !data.documents) return [];
 
     return data.documents

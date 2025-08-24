@@ -24,6 +24,7 @@ export default function Button({
 
 const variants = {
   primary: "bg-main__primary-300",
+  primaryTransparent: "bg-transparent border border-main__primary-300",
   secondary: "bg-other__paper",
   tertiary: "bg-other__extra border border-other__outline-border/23",
   tertiaryTransparent: "bg-transparent border border-other__outline-border/23",

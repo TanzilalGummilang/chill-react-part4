@@ -76,14 +76,16 @@ const navLinks = [
   },
 ];
 
-const loggedInItems = (onLogout: () => void): MenuItem[] => [
-  { label: "Profil Saya", href: "#" },
-  { label: "Keluar", href: "#", onClick: onLogout },
-];
-
 const guestItems: MenuItem[] = [
   { label: "Sign In", href: "/login" },
 ];
+
+function loggedInItems(onLogout: () => void): MenuItem[] {
+  return [
+    { label: "Profil Saya", href: "/profile" },
+    { label: "Keluar", href: "#", onClick: onLogout },
+  ];
+}
 
 function Avatar({ isLoggedIn }: { isLoggedIn: boolean }) {
   const avatar = isLoggedIn ? "/images/avatar.png" : "/images/avatar-guest.png";

@@ -19,13 +19,13 @@ interface FirestoreValue {
   bytesValue?: string;
 }
 
-interface FirestoreDocument {
+export interface FirestoreDocument {
   name: string;
   fields: Record<string, FirestoreValue>;
   createTime: string;
   updateTime: string;
 }
 
-export interface FirestoreResponse {
+export interface FirestoreDocuments {
   documents: FirestoreDocument[];
 }

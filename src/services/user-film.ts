@@ -1,7 +1,7 @@
 import { retrieveFilms, type StoredFilm } from "./film";
 import { apiUrl } from "../utils/constants";
-import { getCurrentUser } from "./auth";
-import type { FirestoreResponse } from "./types";
+import { getCurrentUser } from "./user";
+import type { FirestoreDocuments } from "./types";
 
 interface UserFilm {
   filmId: StoredFilm["id"];
@@ -22,7 +22,7 @@ async function retrieveUserFilms(): Promise<UserStoredFilm[]> {
       return [];
     }
 
-    const data = await response.json() as FirestoreResponse;
+    const data = await response.json() as FirestoreDocuments;
     if (!data || !data.documents) return [];
 
     return data.documents
