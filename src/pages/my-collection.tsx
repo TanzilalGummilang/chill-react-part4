@@ -5,7 +5,7 @@ import { getUserFilms, removeUserFilm } from "../services/user-film";
 import type { StoredFilm } from "../services/film";
 import { useAuth } from "../contexts/AuthContext";
 
-export default function MyCollection() {
+export default function MyCollectionPage() {
   const { isLoggedIn } = useAuth();
   const [userFilms, setUserFilms] = useState<StoredFilm[]>([]);
   const [loading, setLoading] = useState(true);
@@ -33,7 +33,7 @@ export default function MyCollection() {
 
   return (
     <main className="space-y-10 lg:space-y-20 mt-5 mb-10 lg:mt-10 lg:mb-20">
-      <section className="new-release container">
+      <section className="my-collection container">
         <Heading
           level="h1"
           className="section-title mb-4 lg:mb-6"
